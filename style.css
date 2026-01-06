@@ -1,0 +1,114 @@
+section {
+  padding: 40px;
+}
+
+body {
+  font-family: 'Tahoma', sans-serif;
+  background: linear-gradient(180deg, #020617 0%, #020617 35%, #0b1120 70%, #020617 100%);
+  color: #e5f2ff;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(to bottom, #020617, #020617, #020617);
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.6);
+  box-shadow: 0 6px 25px rgba(15, 23, 42, 0.9);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  direction: ltr;
+}
+
+nav a {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+nav a:hover {
+  color: #e0f2fe;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
+  transform: translateY(-1px);
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #dbeafe;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.car {
+  background: #020617;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.9);
+  border: 2px solid #0ea5e9;
+  text-align: center;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.car:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 16px 40px rgba(56, 189, 248, 0.7);
+}
+
+.car img {
+  width: 100%;
+  display: block;
+  border-bottom: 2px solid #0ea5e9;
+}
+
+.car h3 {
+  padding: 10px;
+  text-align: center;
+  font-size: 18px;
+  color: #7dd3fc;
+}
+
+footer {
+  background: #020617;
+  color: #7dd3fc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  border-top: 1px solid #0b1120;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+.card {
+  width: fit-content;
+  height: fit-content;
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 25px;
+  gap: 20px;
+  padding-right: 540px;
+}
+
+.center {
+  padding-left: 200px;
+  padding-right: 200px;
+}
